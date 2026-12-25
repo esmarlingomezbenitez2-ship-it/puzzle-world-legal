@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Puzzle World — Legal</title>
+  <style>
+    :root { --text:#f5efff; --muted:#c9b8ef; --accent:#ff7ad9; --gold:#ffd84d; --link:#7fe9d3; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; background:linear-gradient(160deg,#150c2e,#2a1760 60%,#44208a); color:var(--text); font-family:"Segoe UI", Roboto, Arial, sans-serif; line-height:1.6; padding:32px 18px; }
+    main { width:100%; max-width: 640px; text-align:center; }
+    .logo { width: 112px; height: 112px; border-radius: 28px; box-shadow: 0 18px 40px rgba(0,0,0,.45); border: 2px solid rgba(255,255,255,.18); }
+    h1 { font-size: clamp(30px, 6vw, 44px); margin: 18px 0 4px; }
+    p.lead { color: var(--muted); margin: 0 0 28px; }
+    .cards { display:grid; gap:14px; text-align:left; }
+    a.card { display:block; text-decoration:none; color:inherit; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:18px; padding:18px 20px; transition: transform .15s ease, border-color .15s ease; }
+    a.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    a.card strong { display:block; font-size:18px; color: var(--gold); }
+    a.card span { color: var(--muted); font-size:14px; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--link); }
+  </style>
+</head>
+<body>
+<main>
+  <!-- Si publicas estos archivos, copia también tu icono como logo.png en esta carpeta -->
+  <img class="logo" src="logo.png" alt="Puzzle World" onerror="this.style.display='none'" />
+  <h1>Puzzle World</h1>
+  <p class="lead">Información legal de la aplicación</p>
+  <div class="cards">
+    <a class="card" href="privacidad.html">
+      <strong>Política de Privacidad</strong>
+      <span>Cómo tratamos tus datos, anuncios, compras y el reto de $5.</span>
+    </a>
+    <a class="card" href="terminos.html">
+      <strong>Términos de Uso</strong>
+      <span>Normas de uso, monedas virtuales, suscripción y condiciones del reto.</span>
+    </a>
+  </div>
+  <footer>
+    Responsable: Esmarlin Gomez Benitez<br />
+    Contacto: <a href="mailto:esmarlingomezbenitez2@gmail.com">esmarlingomezbenitez2@gmail.com</a><br />
+    Última actualización: 24 de diciembre de 2026
+  </footer>
+</main>
+</body>
+</html>
